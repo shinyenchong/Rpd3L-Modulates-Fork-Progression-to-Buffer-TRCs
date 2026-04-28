@@ -20,8 +20,8 @@ R1="F1_S1_R1_001.fastq"
 R2="F1_S1_R2_001.fastq"
 OUTDIR="./SAMFILE"
 SAMPLE="F1"
-N_READS=3000000
-THREADS=30
+N_READS=5000000
+THREADS=128
 
 # Create output directory if it does not exist
 mkdir -p "${OUTDIR}"
